@@ -95,31 +95,4 @@ space-blaster-199x/
 
 ---
 
-## 🌐 การ Deploy ขึ้นเล่นออนไลน์ (Deploy to Web)
 
-### 1. วิธี Deploy บน GitHub Pages (แนะนำ & ง่ายที่สุด)
-1. ไปที่แท็บ **Settings** ของ Repository บน GitHub
-2. เลือกเมนู **Pages** (แถบเมนูด้านซ้าย)
-3. ใต้หัวข้อ **Build and deployment > Source** ให้เลือก `Deploy from a branch`
-4. เลือก Branch: `main` และโฟลเดอร์: `/ (root)` แล้วกด **Save**
-5. รอประมาณ 1-2 นาที คุณจะได้ URL เว็บเกม เช่น:  
-   `https://Thawatchai-Yodyeam.github.io/space-blaster-199x/`
-
-### 2. วิธี Deploy บน Vercel / Netlify
-1. ล็อกอินเข้าใช้งาน [Vercel](https://vercel.com) หรือ [Netlify](https://www.netlify.com)
-2. เลือก **Import Git Repository** แล้วเลือกโปรเจกต์ `space-blaster-199x`
-3. ตั้งค่า Build Command เป็น **ว่างไว้ (ไม่ต้องกรอก)** และ Publish Directory เป็น `./`
-4. กด **Deploy** เพื่อรับลิงก์เล่นเกมได้ทันที
-
----
-
-## 👨‍💻 ผู้พัฒนา (Developer)
-
-- **ผู้สร้างสรรค์:** Thawatchai Yodyeam ([@Thawatchai-Yodyeam](https://github.com/Thawatchai-Yodyeam))
-- **วิชา:** Game Design & Development (Year 3)
-
----
-
-<div align="center">
-⭐ หากคุณชื่นชอบเกมนี้ อย่าลืมกด <b>Star</b> ให้กับ Repository นี้นะครับ! ⭐
-</div>
